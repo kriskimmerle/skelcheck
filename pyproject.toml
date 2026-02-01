@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skelcheck"
+version = "0.1.0"
+description = "Zero-dependency Python project packaging validator (PEP 517/518/621)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Kris Kimmerle", email = "kris@kimmerle.com"}
+]
+keywords = ["packaging", "validation", "pep517", "pep518", "pep621", "pyproject", "toml"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/skelcheck"
+Repository = "https://github.com/kriskimmerle/skelcheck"
+Issues = "https://github.com/kriskimmerle/skelcheck/issues"
+
+[project.scripts]
+skelcheck = "skelcheck:main"
